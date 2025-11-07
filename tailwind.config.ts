@@ -57,6 +57,34 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "project-purple": {
+          DEFAULT: "hsl(var(--color-purple))",
+          foreground: "hsl(var(--color-purple-foreground))",
+        },
+        "project-green": {
+          DEFAULT: "hsl(var(--color-green))",
+          foreground: "hsl(var(--color-green-foreground))",
+        },
+        "project-yellow": {
+          DEFAULT: "hsl(var(--color-yellow))",
+          foreground: "hsl(var(--color-yellow-foreground))",
+        },
+        "project-olive": {
+          DEFAULT: "hsl(var(--color-olive))",
+          foreground: "hsl(var(--color-olive-foreground))",
+        },
+        "project-gray": {
+          DEFAULT: "hsl(var(--color-gray))",
+          foreground: "hsl(var(--color-gray-foreground))",
+        },
+        "project-blue": {
+          DEFAULT: "hsl(var(--color-blue))",
+          foreground: "hsl(var(--color-blue-foreground))",
+        },
+        "project-dark": {
+          DEFAULT: "hsl(var(--color-dark))",
+          foreground: "hsl(var(--color-dark-foreground))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
