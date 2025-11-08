@@ -7,6 +7,7 @@ interface ProjectCardProps {
   colorClass: string;
   link?: string;
   size?: "small" | "large";
+  preview?: React.ReactNode;
 }
 
 export const ProjectCard = ({ 
@@ -14,27 +15,33 @@ export const ProjectCard = ({
   description, 
   colorClass, 
   link = "#",
-  size = "small" 
+  size = "small",
+  preview 
 }: ProjectCardProps) => {
   return (
     <a
       href={link}
+      target="_blank"
+      rel="noopener noreferrer"
       className={cn(
-        "group relative rounded-3xl p-8 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg",
+        "group relative rounded-3xl p-6 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg",
         "flex flex-col justify-between",
-        size === "large" ? "min-h-[300px]" : "min-h-[250px]",
+        size === "large" ? "min-h-[280px]" : "min-h-[220px]",
         colorClass
       )}
     >
-      <div className="absolute top-6 right-6">
-        <div className="rounded-full bg-background/90 p-2 transition-transform group-hover:scale-110">
-          <ArrowUpRight className="h-5 w-5" />
+      {/* Icon */}
+      <div className="absolute top-4 right-4">
+        <div className="rounded-full bg-background/80 p-1.5 transition-transform group-hover:scale-110">
+          <ArrowUpRight className="h-4 w-4" />
         </div>
       </div>
 
+      {/* Content */}
       <div>
-        <h3 className="text-3xl font-bold mb-3">{title}</h3>
-        <p className="text-base leading-relaxed opacity-90">{description}</p>
+        <h3 className="text-lg font-semibold mb-2 leading-tight">{title}</h3>
+        <p className="text-sm leading-relaxed opacity-80">{description}</p>
+        {preview}
       </div>
     </a>
   );

@@ -15,16 +15,9 @@ const experiences: ExperienceItem[] = [
   },
   {
     company: "Outside Hospitality",
-    role: "Frontend designer/developer",
+    role: "Full Stack Developer with Node.js and React",
     period: "Aug 2024 - Sep 2025",
     type: "Full-Time",
-  },
-  {
-    company: "Outside Hospitality",
-    role: "Frontend engineer",
-    period: "Sep 2025 - Present",
-    type: "Full-Time",
-    current: true,
   },
 ];
 
@@ -62,10 +55,6 @@ export const Experience = () => {
               </div>
             ))}
           </div>
-        </div>
-
-        <div className="mt-12 text-center">
-          <p className="text-sm font-medium text-foreground/60">Currently Employed</p>
         </div>
       </div>
     </section>
